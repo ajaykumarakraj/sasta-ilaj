@@ -88,10 +88,10 @@ export default function HomePage({
               <span className="text-teal-300">Your choice.</span>
             </h1>
 
-            <p className="mt-7 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
+            {/* <p className="mt-7 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
               Discover trusted hospitals, explore medical specialties and
               find the right healthcare options for you and your family.
-            </p>
+            </p> */}
 
             <div className="mt-9 flex flex-wrap gap-4">
               <a
