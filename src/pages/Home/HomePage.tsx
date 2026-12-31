@@ -80,13 +80,13 @@ export default function HomePage({
               YOUR HEALTHCARE DISCOVERY PARTNER
             </div>
 
-            <h1 className="mt-8 max-w-2xl text-5xl font-black leading-[1.12] tracking-tight sm:text-6xl lg:text-7xl">
+            {/* <h1 className="mt-8 max-w-2xl text-5xl font-black leading-[1.12] tracking-tight sm:text-6xl lg:text-7xl">
               Your health.
               <br />
               Your care.
               <br />
               <span className="text-teal-300">Your choice.</span>
-            </h1>
+            </h1> */}
 
             {/* <p className="mt-7 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
               Discover trusted hospitals, explore medical specialties and
