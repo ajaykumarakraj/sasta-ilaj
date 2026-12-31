@@ -75,10 +75,10 @@ export default function HomePage({
         <div className="container-page relative grid min-h-[650px] items-center gap-14 py-20 lg:grid-cols-2 lg:py-24">
 
           <div className="z-10">
-            <div className="inline-flex items-center gap-2 rounded-full border border-teal-300/20 bg-teal-300/10 px-4 py-2 text-xs font-bold tracking-wide text-teal-200">
+            {/* <div className="inline-flex items-center gap-2 rounded-full border border-teal-300/20 bg-teal-300/10 px-4 py-2 text-xs font-bold tracking-wide text-teal-200">
               <Sparkles size={15} />
               YOUR HEALTHCARE DISCOVERY PARTNER
-            </div>
+            </div> */}
 
             {/* <h1 className="mt-8 max-w-2xl text-5xl font-black leading-[1.12] tracking-tight sm:text-6xl lg:text-7xl">
               Your health.
@@ -88,17 +88,17 @@ export default function HomePage({
               <span className="text-teal-300">Your choice.</span>
             </h1> */}
 
-            {/* <p className="mt-7 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
+            <p className="mt-7 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
               Discover trusted hospitals, explore medical specialties and
               find the right healthcare options for you and your family.
-            </p> */}
+            </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
               <a
                 href="#hospitals"
                 className="inline-flex items-center gap-3 rounded-xl bg-teal-400 px-7 py-4 text-sm font-extrabold text-[#062e35] shadow-xl shadow-teal-900/30 transition hover:-translate-y-1 hover:bg-teal-300"
               >
-                Explore Hospitals
+                Explore Hospitals  working condition m h code
                 <ArrowRight size={18} />
               </a>
 
